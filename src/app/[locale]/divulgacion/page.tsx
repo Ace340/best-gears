@@ -16,6 +16,13 @@ export async function generateMetadata({
   return {
     title: locale === "es" ? "Divulgación de afiliados" : "Affiliate disclosure",
     robots: { index: false },
+    alternates: {
+      canonical: `${site.url}/${locale}/divulgacion`,
+      languages: {
+        es: `${site.url}/es/divulgacion`,
+        en: `${site.url}/en/divulgacion`,
+      },
+    },
   };
 }
 

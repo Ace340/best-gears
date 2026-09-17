@@ -14,6 +14,8 @@ export interface ArticleFrontmatter {
   updated?: string;
   image?: string;
   featured?: boolean;
+  /** Slug del artículo traducido (para hreflang ES↔EN correcto) */
+  translationSlug?: string;
 }
 
 export interface Article {

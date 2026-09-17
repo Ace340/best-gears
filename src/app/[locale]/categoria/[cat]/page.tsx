@@ -24,6 +24,13 @@ export async function generateMetadata({
       locale === "es"
         ? `Guías de ${label.toLowerCase()} probadas en obra real — ${site.name}`
         : `${label} guides tested on real job sites — ${site.name}`,
+    alternates: {
+      canonical: `${site.url}/${locale}/categoria/${cat}`,
+      languages: {
+        es: `${site.url}/es/categoria/${cat}`,
+        en: `${site.url}/en/categoria/${cat}`,
+      },
+    },
   };
 }
 

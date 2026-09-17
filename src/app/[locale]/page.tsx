@@ -1,11 +1,30 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 import ArticleCard from "@/components/ArticleCard";
 import { locales, categories, t, type Locale } from "@/lib/i18n";
 import { getAllArticles } from "@/lib/content";
+import { site } from "@/lib/site.config";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  return {
+    alternates: {
+      canonical: `${site.url}/${locale}`,
+      languages: {
+        es: `${site.url}/es`,
+        en: `${site.url}/en`,
+      },
+    },
+  };
 }
 
 const catMeta: Record<string, { emoji: string; subEs: string; subEn: string }> = {

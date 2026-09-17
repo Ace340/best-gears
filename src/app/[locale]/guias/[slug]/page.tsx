@@ -32,15 +32,21 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const article = getArticle(locale as Locale, slug);
   if (!article) return {};
+
+  // hreflang correcto: el slug de la traducción puede diferir del propio
+  const other: Locale = locale === "es" ? "en" : "es";
+  const translated = getArticle(other, article.data.translationSlug ?? slug);
+  const languages: Record<string, string> = {
+    es: `${site.url}/es/guias/${locale === "es" ? slug : (translated?.slug ?? article.data.translationSlug ?? slug)}`,
+    en: `${site.url}/en/guias/${locale === "en" ? slug : (translated?.slug ?? article.data.translationSlug ?? slug)}`,
+  };
+
   return {
     title: article.data.title,
     description: article.data.description,
     alternates: {
       canonical: `${site.url}/${locale}/guias/${slug}`,
-      languages: {
-        es: `${site.url}/es/guias/${slug}`,
-        en: `${site.url}/en/guias/${slug}`,
-      },
+      languages,
     },
   };
 }

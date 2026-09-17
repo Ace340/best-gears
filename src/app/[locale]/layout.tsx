@@ -28,13 +28,6 @@ export async function generateMetadata({
     verification: {
       google: googleSiteVerification || undefined,
     },
-    alternates: {
-      canonical: `${site.url}/${locale}`,
-      languages: {
-        es: `${site.url}/es`,
-        en: `${site.url}/en`,
-      },
-    },
     openGraph: {
       siteName: site.name,
       locale: es ? "es_MX" : "en_CA",

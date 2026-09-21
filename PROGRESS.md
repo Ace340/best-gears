@@ -1,82 +1,85 @@
-# 📋 Progreso y Roadmap — Best Gears (Amazon Afiliados)
+# 📋 Progreso y Roadmap — DailyWorkGear (Amazon Afiliados)
 
-*Actualizado: 9 de septiembre, 2026 — 2:25 PM (tarde)*
-
----
-
-## ✅ Lo que hemos hecho
-
-### Fase estrategia (8 sept)
-- [x] Análisis de 5 nichos candidatos → ganador: **workgear/construcción** (competencia baja, tickets altos, recompra, comunidad latina GTA desatendida)
-- [x] Lista de 30 keywords en 5 clústeres: botas, loncheras, ropa/protección, accesorios, cuidado *(ver `keywords-workgear.md` en el repo de investigación)*
-- [x] Decisión de arquitectura: **sitio de nicho bilingüe ES/EN** (español primero = victorias rápidas; inglés = volumen largo plazo)
-- [x] Evaluación del método "web IA + Hostinger Horizons" (Skilio) → descartado copiarlo; mejor sitio propio + IA como asistente
-
-### Fase desarrollo (8-9 sept)
-- [x] Sitio completo scaffoldeado: **Next.js 16 + TypeScript + Tailwind 4**
-- [x] Bilingüe real: `/es` y `/en` con hreflang, redirección por idioma del navegador
-- [x] Pipeline de contenido: artículos en **MDX** con componentes afiliados (`ProductCard`, `CompareTable`, `VerdictBox`)
-- [x] SEO técnico: sitemap.xml, robots.txt, JSON-LD (Article), canonicals, metadata por página, breadcrumb
-- [x] Cumplimiento Amazon: divulgación de afiliados (ToS), links con `rel="sponsored nofollow noopener"`
-- [x] 21 páginas estáticas (SSG) = Core Web Vitals perfectos
-- [x] Repo GitHub privado: `github.com/Ace340/best-gears`
-- [x] **Deploy en Vercel**: `https://best-gears.vercel.app`
-
-### Fase monetización (9 sept)
-- [x] Tag de Associates integrado: `acestore079-20` (programa **amazon.ca**)
-- [x] **Primer artículo completo y en producción** (ES + EN): *"Las Mejores Botas de Seguridad Baratas que SÍ Aguantan la Obra (2026)"*
-  - 4 botas con links reales:
-    | Producto | ASIN | Posición |
-    |---|---|---|
-    | KPR M706 ASTM Impermeable | `B0FBWNMDD5` | 🥇 Mejor overall barata |
-    | KPR Thinsulate Full-Grain | `B08X2V5KFR` | ❄️ Mejor para invierno |
-    | KELODON Anti-Punción | `B0CFHMP1FJ` | 📌 Mejor anti-clavos |
-    | MooseLog Chelsea | `B0H1K2T1YX` | 🦶 Más práctica sin cordones |
-- [x] **Artículo #2 publicado** (ES + EN): *"Las Mejores Loncheras Térmicas para Trabajo (2026)"* — 4 productos reales:
-  - Lifewit Térmica `B0BW3KP1V2` — ⚖️ Mejor equilibrio (pick)
-  - Expandable 24 Latas `B09Y93RGJC` — 🍱 Más espaciosa
-  - TRAVELISIMO Eléctrica `B0CHDNV5J4` — 🔥 La que calienta
-  - Portable Negra `B0BFHPYFR8` — 🎒 Más portable
-- [x] **Click registrado en Associates Central** ✅ — embudo completo verificado (sitio → tag → Amazon → reports)
-- [x] **Google Search Console verificado** ✅ (etiqueta HTML)
-- [x] Sitemap enviado en GSC — *“Couldn't fetch” inicial = lag normal de propiedad nueva; reenviar si persiste el 10 sept*
+*Actualizado: 20 de septiembre, 2026 (noche)*
 
 ---
 
-## 🚀 Siguientes pasos (en orden de prioridad)
+## ✅ Lo que hemos hecho (8–21 sept)
 
-### Esta semana
-1. ~~Enviar sitemap en GSC~~ ✅ hecho (pendiente confirmar “Correcto” tras el lag de Google)
-2. ~~Confirmar tracking de clicks~~ ✅ hecho (click registrado)
-3. **Artículo #3** — "Termo para café que dura 12 horas" (Juan lo pospuso para más tarde — pedirle 3-4 links de termos cuando esté listo)
-4. **Bing Webmaster Tools** — importa todo desde GSC con un clic *(3 min, tráfico extra gratis)*
+### Estrategia (8 sept)
+- [x] Análisis de 5 nichos → ganador: **workgear/construcción** (competencia baja, tickets altos, recompra, comunidad latina GTA desatendida)
+- [x] 30 keywords en 5 clústeres (`../amazon-affiliate/keywords-workgear.md`)
+- [x] Decisión: **sitio de nicho bilingüe ES/EN**, español primero
+- [x] Halloween site evaluado y **descartado** (ventana SEO cerrada; energía redirigida al clúster de invierno)
 
-### Este mes
-5. **Decidir marca final** → comprar dominio (.com ~$12/año) → apuntar en Vercel → cambiar `site.url` en config
-6. Artículos #3-#5 (siguiendo el orden de `keywords-workgear.md`: botas → loncheras → cuidado)
-7. Compartir con moderación: grupos FB de obreros/construcción en Canadá, Reddit (r/Construction, r/BIENES_TANGIBLES?) — **siempre compartir el artículo, nunca links directos de Amazon**
-8. Destapando el Arte (Fase 0 del plan): registrar `afiliados.amazon.com.mx` para la audiencia mexicana + links de libros/arte en descripciones → asegura las 3 ventas en 180 días
+### Desarrollo (8–9 sept)
+- [x] Sitio completo: **Next.js 16 + TypeScript + Tailwind 4**, SSG, 25 páginas
+- [x] Pipeline MDX con componentes afiliados (`ProductCard`, `CompareTable`, `VerdictBox`, imágenes soportadas)
+- [x] SEO técnico: sitemap, robots, JSON-LD, hreflang, breadcrumbs
+- [x] Repo: `github.com/Ace340/best-gears` (SSH del server autenticado)
+- [x] Deploy: **<https://best-gears.vercel.app>** (auto-deploy por push)
 
-### Mes 2-3
-9. 15-20 artículos publicados total (ES), empezar espejo EN de los mejores
-10. TikTok/Shorts: demos de producto ("día con estas botas en obra")
-11. Captura de emails (newsletter de ofertas dentro del nicho — vía sitio, nunca directo a Amazon)
+### Marca (10–21 sept)
+- [x] **DailyWorkGear confirmado** — live en el sitio (config-driven, `site.config.ts`)
+- [x] Tagline: ES *"El equipo que aguanta tu día a día"* / EN *"Gear for the everyday grind"*
+
+### Monetización (9–13 sept)
+- [x] Tag real integrado: `acestore079-20` (programa **amazon.ca**)
+- [x] **3 artículos completos publicados** (ES + EN), 13 productos monetizados:
+  | Artículo | Productos (ASIN) |
+  |---|---|
+  | Botas baratas que aguantan | KPR M706 `B0FBWNMDD5` · KPR Thinsulate `B08X2V5KFR` · KELODON `B0CFHMP1FJ` · MooseLog `B0H1K2T1YX` |
+  | Loncheras térmicas | Lifewit `B0BW3KP1V2` · Expandable `B09Y93RGJC` · TRAVELISIMO eléctrica `B0CHDNV5J4` · Portable `B0BFHPYFR8` |
+  | Botas de invierno −30°C | NORTIV 8 `B07FTGY1XR` · Kamik Icebreaker `B0198WPUOQ` · CAT Calibrate `B0BVHFFQPN` · KPR · KELODON |
+- [x] Cross-links internos (art. 1 ↔ art. 3)
+- [x] **Primer click registrado en Associates** — embudo verificado
+
+### SEO (13–21 sept)
+- [x] GSC verificado (etiqueta HTML)
+- [x] Sitemap procesado: **SUCCESS, 16 páginas descubiertas** (13 sept)
+- [x] Cron semanal: chequeo SEO cada **jueves 2 PM Toronto** → #amazon-affiliate
+- [x] **Fix canonical** (17 sept): páginas de categoría declaran su propia canonical + hreflang ES↔EN con slugs de traducción correctos (`translationSlug` en frontmatter) — respuesta al email "Google chose different canonical"
+- [x] Vercel Analytics integrado al código *(falta confirmar el toggle Enable en el dashboard)*
+
+### Diseño (21 sept)
+- [x] Disclaimer de afiliados: restilizado a línea mínima al **final** de cada artículo + footer permanente + página `/divulgacion` (cumplimiento Amazon/FTC mantenido)
 
 ---
 
-## 📌 Decisiones pendientes
-- **Marca y dominio** — candidatos verificados libres (8 sept): `geardeobra.com`, `equipodeobra.com`, `obragear.com` — Juan quiere darle más vueltas
-- Nombre actual en el sitio: **ObraGear** (provisional, config-driven: `src/lib/site.config.ts`)
+## 🚀 Siguientes pasos (priorizados)
 
-## 🔧 Notas técnicas importantes
-- **Cambiar la marca**: solo editar `src/lib/site.config.ts` (una línea)
-- **Al comprar dominio**: cambiar `site.url` en el mismo archivo + registrar NUEVA propiedad "Dominio" en GSC (con DNS)
-- **next-mdx-remote v6**: usa `blockJS: false` (necesario para props con arrays en MDX) — no revertir
-- **Plantilla para artículos**: copiar cualquiera de los 2 existentes (`content/es/`, `content/en/`)
+### Ya / esta semana
+1. **Validar el fix en GSC** — Páginas → "Duplicado, Google eligió canonical distinta" → **"Validar corrección"** *(2 min, pendiente de confirmar)*
+2. **Confirmar Analytics** — Vercel → proyecto → Analytics → **Enable** *(1 min)*
+3. **Comprar dominio** → `dailyworkgear.ca` (~$20 CAD; CIRA pide presencia canadiense — plan B `dailyworkgear.net` $13) → conectar en Vercel → actualizar `site.url` → nueva propiedad GSC **← el pendiente más importante**
+4. **Posts para Facebook** — 2 listos para redactar (botas "deja de gastar $250" / loncheras "comida caliente sin microondas")
+5. **Lanzar estrategia de grupos FB** (3 fases: reconocimiento → presencia 80/20 → posts de valor con formato historia+problema+solución)
+
+### Próximas 2 semanas
+6. **Artículo #4:** calcetines y plantillas térmicas 🧦 (el art. de invierno lo referencia 2x — demanda interna ya existe) o termos
+7. Artículos #5–6: ropa térmica / guantes de invierno (cerrar el clúster de invierno antes de noviembre)
+
+### Mes 2+
+8. **PA-API 5.0** tras las 3 primeras ventas → imágenes y precios automáticos para todo el sitio
+9. SiteStripe Image links (8 productos) como intermedio
+10. Espejo EN de lo mejor, TikTok/Shorts, newsletter
+11. Destapando el Arte (Fase 0): registro en `afiliados.amazon.com.mx` + links de libros/arte → asegura las 3 ventas en 180 días
+
+---
+
+## 📌 Decisiones tomadas
+- Nicho > sitio general de deals (autoridad tópica)
+- Presupuesto-first en el framing de artículos (los picks de Juan son gama accesible)
+- Halloween descartado 2026 (posible junio 2027)
+- Disclaimer: mínimo visible al final del artículo + footer (compromiso legal-estética)
+
+## 🔧 Notas técnicas
+- Marca/dominio/emails: **una sola línea** en `src/lib/site.config.ts`
+- `next-mdx-remote` v6: requiere `blockJS: false` (props con arrays) — no revertir
+- Amazon bloquea scraping → productos los elige Juan, no se fetchean
+- Plantilla de artículo: copiar `content/es/botas-trabajo-invierno-canada.mdx` (la más completa: incluye `translationSlug`)
+- **Regla:** siempre `npm run build` antes de declarar éxito
 
 ## 🔗 Links clave
-- Sitio: <https://best-gears.vercel.app>
-- Repo: <https://github.com/Ace340/best-gears>
-- Associates Central: <https://associates.amazon.ca>
-- Search Console: <https://search.google.com/search-console>
-- Vercel: <https://vercel.com> (deploy automático en cada push a `main`)
+- Sitio: <https://best-gears.vercel.app> · Repo: <https://github.com/Ace340/best-gears>
+- Associates (amazon.ca): <https://associates.amazon.ca> · GSC: <https://search.google.com/search-console> · Vercel: <https://vercel.com>

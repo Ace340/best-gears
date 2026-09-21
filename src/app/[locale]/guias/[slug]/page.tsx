@@ -118,8 +118,6 @@ export default async function ArticlePage({
         )}
       </p>
 
-      <AffiliateDisclosure locale={locale} />
-
       <div className="prose-article mt-6">
         <MDXRemote
           source={article.content}
@@ -130,6 +128,8 @@ export default async function ArticlePage({
           }}
         />
       </div>
+
+      <AffiliateDisclosure locale={locale} />
 
       {/* Relacionados */}
       {related.length > 0 && (
